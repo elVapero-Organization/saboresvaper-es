@@ -1,5 +1,5 @@
 {
-  "name": "Sabores Vaper y Vapers Desehables",
+  "name": "SaboresVaper.es",
   "short_name": "Sabores Vaper",
   "icons": [
     {
@@ -15,7 +15,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
+  "theme_color": "#14141f",
+  "background_color": "#14141f",
   "display": "standalone"
 }
